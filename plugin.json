@@ -1,0 +1,17 @@
+{
+  "name": "fin-fraud-audit-internal-controls",
+  "displayName": "Thiết lập kiểm soát nội bộ phòng chống gian lận tài chính kế toán",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fin-fraud-audit-internal-controls",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết lập kiểm soát nội bộ phòng chống gian lận tài chính kế toán - Thiết kế hệ thống kiểm soát nội bộ (Internal Controls) theo khung COSO nhằm ngăn ngừa | AI Skill Tài chính DN",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fin-fraud-audit-internal-controls cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fin-fraud-audit-internal-controls"
+  ]
+}
